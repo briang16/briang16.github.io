@@ -1,0 +1,161 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background: url("img/statue.png") no-repeat center fixed;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e10600;
+  padding: 10px 30px;
+  color: white;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  width: 40px;
+}
+
+header nav a {
+  margin-left: 15px;
+  padding: 8px 15px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+header nav a:hover,
+header nav a.active {
+  background: white;
+  color: black;
+}
+
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 60px 40px;
+}
+
+
+.imagen-jugador img {
+  width: 350px;
+  border-radius: 10px;
+  border: 6px solid #222;
+}
+
+
+.tarjeta {
+  background: rgba(255, 0, 0, 0.9);
+  padding: 30px 40px;
+  border-radius: 20px;
+  max-width: 550px;
+  color: white;
+}
+
+.tarjeta h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.tarjeta p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.tarjeta a {
+  color: #002fff;
+  text-decoration: none;
+}
+
+.tarjeta a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Responsividad */
+@media (max-width: 768px) {
+   .hamburger {
+    display: block;
+  }
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  header .logo {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header nav {
+     display: none;
+    flex-direction: column;
+    background: #e10600;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 180px;
+    padding: 10px;
+    border-radius: 0 0 0 12px;
+  }
+  
+  header nav.active {
+    display: flex;
+  }
+
+  header nav a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .contenedor {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .imagen-jugador img {
+    width: 70%;
+  }
+
+  .tarjeta {
+    width: 90%;
+  }
+}
+@media (max-width: 480px) {
+    header nav a {
+    display: block;
+    margin: 8px auto;
+    width: 70%;
+  }
+}

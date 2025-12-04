@@ -1,0 +1,195 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+   background: url("img/trofeo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #222;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e10600;
+  padding: 10px 30px;
+  color: white;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  width: 40px;
+  height: 40px;
+}
+
+
+header nav a {
+  margin-left: 15px;
+  padding: 8px 15px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  background: white;
+  color: black;
+}
+
+.teams-bg {
+  background: url('trofeo.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.overlay {
+  background: rgba(255,255,255,0.1);
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.team-card {
+   background: #e10600;
+  padding: 25px;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  align-items: center;      /* Centra verticalmente */
+  justify-content: space-between; /* Separa texto e imagen */
+  gap: 20px;                /* Espacio entre texto e imagen */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.team-card img {
+  width: 120px;
+  height: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.team-card p {
+  flex: 1;
+  line-height: 1.6;
+}
+
+.team-card a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.team-card a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+
+ .hamburger {
+    display: block;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  header .logo {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  header nav {
+     display: none;
+    flex-direction: column;
+    background: #e10600;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 180px;
+    padding: 10px;
+    border-radius: 0 0 0 12px;
+  }
+  
+  header nav.active {
+    display: flex;
+  }
+
+  header nav a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .team-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team-card img {
+    width: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  
+   .hamburger {
+    display: block;
+  }
+ header nav {
+     display: none;
+    flex-direction: column;
+    background: #e10600;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 180px;
+    padding: 10px;
+    border-radius: 0 0 0 12px;
+  }
+  
+  header nav.active {
+    display: flex;
+  }
+   header nav a {
+    display: block;
+    margin: 8px auto;
+    width: 70%;
+  }
+  .team-card {
+    padding: 15px;
+  }
+
+  .team-card p {
+    font-size: 0.9rem;
+  }
+}
